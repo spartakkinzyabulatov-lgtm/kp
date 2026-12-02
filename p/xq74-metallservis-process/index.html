@@ -139,10 +139,11 @@ ul.plain{margin:0;padding-left:22px}ul.plain li{margin:4px 0}
 </style>
 <link rel="stylesheet" href="fields.css?v=20261125-shared2">
 <link rel="stylesheet" href="final.css?v=20261130-1">
+<link rel="stylesheet" href="tel.css?v=20261202-1">
 </head>
 <body>
 <div class="bar">
-  <div class="tabs"><button id="t1" class="on">1. Процесс как есть (v1)</button><button id="t2">2. Варианты КЭВ</button><button id="t3">3. Что меняем</button><button id="t4">4. Воронки amoCRM</button><button id="t5">5. Процесс после редакции (v2, 20.11)</button><button id="t6">6. Новые воронки · 24.11</button><button id="t7">7. Предлагаемые поля</button><button id="t8">8. Итоговые воронки</button><button id="t9">9. Итоговые поля</button><button id="t10">10. Отчёт и план</button></div>
+  <div class="tabs"><button id="t1" class="on">1. Процесс как есть (v1)</button><button id="t2">2. Варианты КЭВ</button><button id="t3">3. Что меняем</button><button id="t4">4. Воронки amoCRM</button><button id="t5">5. Процесс после редакции (v2, 20.11)</button><button id="t6">6. Новые воронки · 24.11</button><button id="t7">7. Предлагаемые поля</button><button id="t8">8. Итоговые воронки</button><button id="t9">9. Итоговые поля</button><button id="t10">10. Отчёт и план</button><button id="t11">11. Схема телефонии</button></div>
   <span id="zoomctl">
   <button id="zo">−</button><span class="z" id="zl">100%</span><button id="zi">+</button>
   <button id="fitw">По ширине</button><button id="fit">Вся схема</button><button id="one">100%</button><button id="tp" class="on">Предложения: показаны</button>
@@ -1578,10 +1579,73 @@ ul.plain{margin:0;padding-left:22px}ul.plain li{margin:4px 0}
 <li><b>Регламент «Зависшие клиенты»</b> — если есть, пришлите, учтём в автозадачах.</li>
 </ol></div>
 </div></div>
+<div id="p11" class="p2" hidden><div class="tel">
+<div class="wrap">
+
+<div class="brand">SolutionCRM · amoCRM + Сипуни</div>
+<h1>Схема распределения входящих звонков</h1>
+<div class="status">Утверждена на созвоне 02.12.2026 · ждём «согласовано» по пунктам с пометкой «уточнить»</div>
+<p class="lead">Как входящий звонок попадает к менеджеру и кто становится ответственным в amoCRM. Схема собрана по решениям созвона 02.12. PDF-версия — в чате. Пункты с жёлтой пометкой «уточнить» ждут вашего ответа. Секунды и порядок менеджеров можно менять уже в процессе работы.</p>
+
+<div class="params">
+  <div class="param"><div class="k">Рабочее время</div><div class="v">8:30–17:30</div><div class="s">по Уфе · пн–пт <span class="q">уточнить</span></div></div>
+  <div class="param"><div class="k">Обед</div><div class="v">13:00–14:00</div><div class="s">звонки идут как обычно, отвечает дежурный</div></div>
+  <div class="param"><div class="k">Ожидание</div><div class="v">20 секунд</div><div class="s">у ответственного, потом дальше</div></div>
+  <div class="param"><div class="k">Нерабочее время</div><div class="v">Голосовое сообщение</div><div class="s">коротко и приятным голосом, без робота</div></div>
+</div>
+
+<div class="legend">
+  <span><i class="sw" style="background:var(--call)"></i>Звонок клиента</span>
+  <span><i class="sw" style="background:var(--blue-bg);border:1px dashed #9db8f5"></i>Действие в amoCRM</span>
+  <span><i class="sw" style="background:var(--amber-bg);border:1px solid var(--amber)"></i>Ответственный меняется</span>
+  <span><i class="sw" style="background:var(--violet-bg);border:1px solid var(--violet)"></i>Ответственный не меняется</span>
+  <span><i class="sw" style="background:var(--red-bg);border:1px solid var(--red)"></i>Никто не ответил</span>
+  <span><i class="sw" style="background:var(--green-bg);border:1px solid var(--green)"></i>Ответили</span>
+</div>
+
+<div id="tel-app"></div>
+
+<div class="two">
+  <div class="panel">
+    <h2>Правила для менеджеров</h2>
+    <ul>
+      <li><b>Звонит у всех сразу — значит, новый клиент.</b> Берёт тот, кто свободен, и клиент становится его.</li>
+      <li><b>Звонит по очереди — значит, текущий клиент коллеги.</b> Ответил вместо коллеги — сразу пишешь <b>примечание в сделке</b>: кто звонил и что нужно.</li>
+      <li><b>Увидел пропущенный от своего клиента — сначала открой сделку</b>, прочитай примечание или послушай запись, потом перезванивай.</li>
+      <li>Эти правила войдут в обучающие материалы и книгу продаж.</li>
+    </ul>
+  </div>
+  <div class="panel">
+    <h2>Позже, после запуска</h2>
+    <ul>
+      <li>Сообщение клиенту после звонка в нерабочее время: «сейчас не работаем, свяжемся в … ».</li>
+      <li>Правило для обеда — по статистике: сколько звонков реально приходит с 13:00 до 14:00.</li>
+      <li>Коллтрекинг (видно, с какой рекламы позвонил клиент) — пришлём расчёт отдельно.</li>
+      <li>Схемы по загрузке в течение дня — когда накопится статистика.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="panel qs">
+  <h2>Что нужно от вас, чтобы утвердить</h2>
+  <ol>
+    <li><b>Новый клиент, никто не взял трубку:</b> на кого ставим сделку и задачу «Пропущенный звонок»? Предлагаем — на Ренату.</li>
+    <li><b>Порядок менеджеров в очереди</b> для текущих клиентов.</li>
+    <li><b>Рабочие дни:</b> понедельник–пятница?</li>
+    <li><b>Кто дежурит в обед</b> (на каждый день или по графику).</li>
+    <li><b>Список поставщиков и других не-продажных контактов</b> — отметим им «Не создавать сделки».</li>
+    <li>Всё остальное в схеме верно? Если да — напишите «согласовано», и передаём в настройку.</li>
+  </ol>
+</div>
+
+
+</div>
+
+</div></div>
 <script>
 (function(){
   var REVIEW_SUFFIX=location.hash.indexOf('?')>=0?location.hash.slice(location.hash.indexOf('?')):'';
-  var N=10, HS=["#", "#kev", "#changes", "#funnels", "#v2", "#new-funnels", "#fields", "#final-funnels", "#final-fields", "#report"], cur=1, s={}, zl=document.getElementById('zl'), zc=document.getElementById('zoomctl');
+  var N=11, HS=["#", "#kev", "#changes", "#funnels", "#v2", "#new-funnels", "#fields", "#final-funnels", "#final-fields", "#report", "#phone"], cur=1, s={}, zl=document.getElementById('zl'), zc=document.getElementById('zoomctl');
   function vp(){return document.getElementById(cur===1?'vp1':'vp'+cur)}
   function sv(){return vp().querySelector('svg')}
   function dims(g){var b=g.viewBox.baseVal;return [b.width,b.height]}
@@ -1609,7 +1673,7 @@ ul.plain{margin:0;padding-left:22px}ul.plain li{margin:4px 0}
   function tab(n){
     cur=n;
     document.querySelectorAll('.vp').forEach(function(v){v.hidden=v.id!==(n===1?'vp1':'vp'+n)});
-    [2,3,4,6,7,8,9,10].forEach(function(k){document.getElementById('p'+k).hidden=n!==k});
+    [2,3,4,6,7,8,9,10,11].forEach(function(k){document.getElementById('p'+k).hidden=n!==k});
     zc.style.display=isSch(n)?'':'none';
     for(var i=1;i<=N;i++)document.getElementById('t'+i).classList.toggle('on',i===n);
     document.getElementById('t'+n).scrollIntoView({block:'nearest',inline:'nearest'});
@@ -1628,6 +1692,7 @@ ul.plain{margin:0;padding-left:22px}ul.plain li{margin:4px 0}
 </script>
 <script src="fields.js?v=20261125-kb1" defer></script>
 <script src="final.js?v=20261128-3" defer></script>
+<script src="tel.js?v=20261202-1" defer></script>
 <script src="shared-reviews.js?v=20261125-2" data-api="https://reviews.193.32.200.27.sslip.io" defer></script>
 </body>
 </html>
