@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>КП: заявки из соцсетей — Skywull</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#1e2a4e;--ink:#252640;--blue:#3e8bb4;--green:#5ab169;--bg:#fff;--surface:#f8fafe;--chip:#e9edef;--muted:#686877;--line:#dde3ef;--blue-ink:#2b6d94;--green-ink:#2f7d40;--f-head:Manrope,"Segoe UI",sans-serif;--f-body:"Golos Text","Segoe UI",sans-serif}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;padding:0 16px 56px;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--f-body)} .wrap{max-width:1080px;margin:auto}
+    h1,h2,h3{margin:0;color:var(--ink);font-family:var(--f-head);text-wrap:balance}h1{font-size:clamp(30px,5.2vw,52px);line-height:1.1;letter-spacing:-.02em}h2{font-size:clamp(26px,3.8vw,38px);line-height:1.15;letter-spacing:-.015em}h3{font-size:20px;line-height:1.3}p{margin:0}.muted{color:var(--muted)}
+    .top{position:sticky;top:0;z-index:2;padding-top:14px}.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 14px 10px 26px;background:var(--navy);border-radius:999px;color:#fff}.brand{display:flex;align-items:center;gap:10px;font:700 14px/1 var(--f-head);letter-spacing:.02em;white-space:nowrap}.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}.nav a{color:#c9d4f0;text-decoration:none;font-size:14px}.nav a:hover{color:#fff}.cta{border:1px solid #fff!important;border-radius:999px;padding:9px 18px;color:#fff!important;white-space:nowrap}
+    section{padding-top:72px;scroll-margin-top:78px}.hero{padding-top:64px}.hero-in,.head{display:flex;flex-direction:column;gap:16px}.hero .lead{max-width:760px;font-size:19px;line-height:1.55;color:var(--muted)}.conf{font-size:12px;letter-spacing:.05em;color:var(--muted)}.badge{display:inline-block;align-self:flex-start;border-radius:6px;padding:8px 14px;background:var(--blue);color:#fff;font-size:13px;line-height:1}.meta{display:flex;flex-wrap:wrap;gap:10px}.chip{padding:8px 14px;border-radius:8px;background:var(--chip);font-size:14px;font-weight:500}.head{max-width:820px;margin-bottom:36px}
+    .read,.cols,.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}.read article,.col,.stat{display:flex;flex-direction:column;gap:14px;min-width:0;padding:24px;border:1px solid var(--line);border-radius:20px}.tag{font-size:12px;font-weight:600;line-height:1;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-ink)}.tag.g{color:var(--green-ink)}.q{font:600 17px/1.35 var(--f-head)}.read p{font-size:15px}.stat{background:var(--surface)}.stat .n{font:800 36px/1 var(--f-head);color:var(--blue-ink)}.stat p{font-size:14px;color:var(--muted);line-height:1.45}
+    .pr{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;padding:36px 0;border-top:1px solid var(--line)}.pr:first-of-type{border-top:0;padding-top:0}.pr .l{display:flex;flex-direction:column;gap:14px}.pr .l p{color:var(--muted)}.reop{display:flex;flex-direction:column;gap:12px;padding:22px 24px;border-radius:20px;background:var(--surface)}.reop p,.reop li{font-size:15px}.reop ul{margin:0;padding-left:18px}.rule{padding-left:14px;border-left:3px solid var(--green);font-weight:500}
+    .flow{display:flex;flex-wrap:wrap;gap:8px 4px;margin:0;padding:0;list-style:none}.flow li{display:inline-flex;align-items:center;padding:7px 12px;border-radius:8px;background:var(--chip);font-size:14px;font-weight:500}.flow li:not(:last-child):after{content:"→";margin-left:12px;margin-right:-4px;color:var(--muted);font-weight:400}.flow .win{background:var(--green);color:#102b17}
+    .m-list{display:flex;flex-direction:column;gap:16px}.m{display:grid;grid-template-columns:150px minmax(0,1fr) 250px;gap:28px;padding:26px;border:1px solid var(--line);border-radius:24px}.when{display:flex;flex-direction:column;gap:8px}.when b{font:800 30px/1 var(--f-head);color:var(--blue-ink)}.when span,.gate{font-size:14px;color:var(--muted)}.m .body{display:flex;flex-direction:column;gap:12px}.m ul{display:flex;flex-direction:column;gap:4px;margin:0;padding-left:18px;font-size:15px}.res{padding:14px 16px;border-radius:14px;background:var(--surface);font-size:15px}.res b{display:block;margin-bottom:6px;font-size:12px;line-height:1;letter-spacing:.08em;text-transform:uppercase;color:var(--green-ink)}.sum{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 40px;padding:26px 28px;border-radius:24px;background:var(--navy);color:#fff}.sum .big{font:800 32px/1 var(--f-head)}.sum p{max-width:570px;color:#c9d4f0;font-size:14px}
+    .col{background:var(--surface)}.col.white{background:#fff}.col ul{display:flex;flex-direction:column;gap:8px;margin:0;padding-left:18px;font-size:15px}.end{display:flex;flex-direction:column;gap:14px;margin-top:72px;padding:clamp(24px,5vw,48px);border-radius:28px;background:var(--navy);color:#fff}.end h2{color:#fff}.end p{max-width:700px;color:#c9d4f0}.draft{margin-top:20px;color:var(--muted);font-size:13px}
+    @media(max-width:860px){.nav ul{display:none}.pr,.m{grid-template-columns:1fr;gap:20px}.when{flex-direction:row;align-items:baseline;gap:12px}} @media print{.top{position:static}.nav{border-radius:10px}section{break-inside:avoid}}
+    #logistics .read,#plants .read,#integrations .read{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+  </style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top"><nav class="nav" aria-label="Разделы"><div class="brand"><svg width="34" height="30" viewBox="0 0 34 30" aria-hidden="true"><polygon points="0,6 14,6 14,22" fill="#3e8bb4"/><polygon points="17,0 31,0 17,14" fill="#5ab169"/></svg>SOLUTION CRM</div><ul><li><a href="#asks">Запрос</a></li><li><a href="#system">Как работает</a></li><li><a href="#safety">Надёжность</a></li><li><a href="#stages">План</a></li><li><a href="#subs">Сервисы</a></li></ul><a class="cta" href="#price">Стоимость</a></nav></div>
+
+  <header class="hero"><div class="hero-in"><p class="conf">КОНФИДЕНЦИАЛЬНО. Документ подготовлен SolutionCRM для Skywull и не подлежит передаче третьим лицам.</p><span class="badge">Предложение</span><h1>Заявки из Instagram и ВКонтакте в amoCRM, без лайков и комплиментов</h1><p class="lead">Менеджер получает только тех, кто хочет купить или спрашивает о пряже. Реакции, эмодзи и «какая красота» складываются отдельно и не отвлекают отдел продаж. А если система сомневается или где-то сбой, обращение уходит человеку, а не теряется.</p><div class="meta"><span class="chip"><b>Instagram</b>: директ, комментарии, ответы на сторис</span><span class="chip"><b>ВКонтакте</b>: сообщения сообщества</span><span class="chip"><b>ИИ-разбор</b> каждого обращения</span><span class="chip"><b>45 000 ₽</b> за всю работу</span><span class="chip"><b>9 рабочих дней</b></span></div></div></header>
+
+  <section id="asks"><div class="head"><span class="badge">Ваш запрос</span><h2>В соцсетях пишут не только покупатели</h2><p class="muted">Если просто подключить Instagram к amoCRM, каждое сообщение и комментарий превращается в сделку. Менеджер тратит время на сердечки, а настоящий вопрос «сколько стоит этот моток?» тонет среди них.</p></div>
+  <div class="read">
+    <article><span class="tag">Вы просили</span><p class="q">«Заявки из Instagram и ВК — в CRM»</p><p><b>За этим:</b> ни один покупатель из соцсетей не должен потеряться, включая тех, кто спрашивает в комментариях под постом.</p><p><b>Делаем:</b> подключаем директ, комментарии и ответы на сторис из Instagram и сообщения сообщества ВК через сервис Wazzup. Стандартная интеграция amoCRM комментарии не передаёт, а для пряжи вопросы под постами — это заявки.</p></article>
+    <article><span class="tag">Вы просили</span><p class="q">«Реакции и комплименты — не менеджеру»</p><p><b>За этим:</b> менеджер работает только с теми, кто может купить.</p><p><b>Делаем:</b> ИИ читает каждое обращение и решает, заявка это или нет. Фильтр по словам здесь не подходит: «классная пряжа, а сколько стоит?» он выбросит из-за слова «классная», а «😍😍» пропустит. ИИ понимает смысл.</p></article>
+    <article><span class="tag">Вы просили</span><p class="q">«Надёжно, даже если пишут криво»</p><p><b>За этим:</b> опечатки, голосовые, фото без подписи и сбои не должны стоить вам заказа.</p><p><b>Делаем:</b> правило «сомнение — к человеку», страховку на случай сбоя и проверку на ваших реальных обращениях до того, как система начнёт распределять сама.</p></article>
+  </div></section>
+
+  <section id="system"><div class="head"><span class="badge">Как это работает</span><h2>Каждое обращение сначала разбирается, потом уходит по адресу</h2><p class="muted">ИИ работает на готовой платформе Suvvy, подключённой к вашей amoCRM. Свой сервер и разработка с нуля не нужны, поэтому запуск занимает 9 рабочих дней. Клиентам ИИ не пишет: он только читает обращение и переносит сделку.</p></div>
+    <div class="pr"><div class="l"><h3>1. Все обращения попадают в воронку «Соцсети: разбор»</h3><p>Директ, комментарии и сообщения ВК сначала падают в отдельную воронку, пока без менеджера. ИИ читает текст, а для комментария ещё и пост, под которым его написали.</p><p>Комментарии с постов, где ничего не продаётся (розыгрыши, личные посты), можно не принимать вовсе: это настраивается в Wazzup списком постов.</p></div><div class="reop"><span class="tag g">Путь обращения</span><ul class="flow"><li>Instagram / ВК</li><li>Wazzup</li><li>Воронка «Соцсети: разбор»</li><li>ИИ определяет тип</li><li class="win">Нужное место</li></ul></div></div>
+    <div class="pr"><div class="l"><h3>2. ИИ раскладывает обращения по четырём типам</h3><p>Каждое решение записывается в примечание сделки с причиной, например «Реакция: только эмодзи». Всегда видно, почему система так решила.</p></div><div class="reop"><span class="tag g">Пример · типы уточним с вами</span><ul>
+      <li><b>Заявка или интерес</b> (цена, наличие, цвет, состав, доставка, «хочу», «как заказать») → основная воронка продаж, менеджеру.</li>
+      <li><b>Действующий покупатель</b> (где мой заказ, возврат, претензия) → в его открытую сделку, ответственному менеджеру.</li>
+      <li><b>Реакция или комплимент</b> (эмодзи, «красота», реакции на сторис, «спасибо») → этап «Реакции», без менеджера.</li>
+      <li><b>Спам и реклама</b> → закрывается как «Нецелевое: спам».</li></ul></div></div>
+    <div class="pr"><div class="l"><h3>3. Реакции не удаляем, а храним</h3><p>Через 7 дней такая сделка сама закрывается как «Нецелевое: реакция». Удалять автоматически не советуем: если ИИ ошибся, удалённое уже не найти.</p></div><div class="reop"><span class="tag g">Зачем хранить</span><ul><li>Проверять, не ушла ли в реакции настоящая заявка.</li><li>Видеть самых активных подписчиков: им можно сделать предложение позже.</li><li>Брать тёплые отзывы о пряже для контента.</li></ul></div></div>
+  </section>
+
+  <section id="safety"><div class="head"><span class="badge">Надёжность</span><h2>Ошибка должна стоить секунды менеджера, а не заказа</h2><p class="muted">ИИ ошибается редко, но не никогда. Поэтому система устроена так, что любая ошибка или сбой уводят обращение к человеку.</p></div>
+  <div class="stats">
+    <div class="stat"><span class="tag">Сомнение</span><p><b>Не уверен — отдаёт менеджеру.</b> Лишний комплимент менеджер закроет за секунду. Потерянный заказ — это деньги.</p></div>
+    <div class="stat"><span class="tag">Сбой</span><p><b>Нет решения 5 минут — отдаёт менеджеру.</b> Если ИИ недоступен или закончился баланс, amoCRM сама переводит обращение менеджеру как есть.</p></div>
+    <div class="stat"><span class="tag">Передумал</span><p><b>Новое сообщение — новая проверка.</b> Клиент прислал «😍», а через час «а сколько стоит?» — сделка переходит в продажи.</p></div>
+    <div class="stat"><span class="tag">Пишут криво</span><p><b>Опечатки, сленг, голосовые.</b> ИИ понимает «скока стоит» и «есь в наличии», голосовые сначала переводятся в текст.</p></div>
+    <div class="stat"><span class="tag">Фото без текста</span><p><b>Картинка «хочу такую»</b> без подписи уходит менеджеру, а не в реакции.</p></div>
+    <div class="stat"><span class="tag">Контроль</span><p><b>Проверяем на ваших данных.</b> Перед включением ИИ несколько дней только ставит метки, а мы сверяем их с реальными обращениями.</p></div>
+  </div></section>
+
+  <section id="stages"><div class="head"><span class="badge">План работ</span><h2>9 рабочих дней: подключаем, проверяем, включаем</h2><p class="muted">Распределение не включается вслепую. Сначала ИИ работает в «тихом режиме»: только ставит метку, а все обращения, как и раньше, идут менеджеру. Включаем, когда видим, что он разбирает ваши обращения правильно.</p></div>
+  <div class="m-list" id="price">
+    <article class="m"><div class="when"><b>Дни 1–5</b><span>подключение</span></div><div class="body"><h3>Каналы, воронка и ИИ</h3><ul>
+      <li>Разбор текущей amoCRM: что осталось от прошлых настроек, что мешает.</li>
+      <li>Подключение Instagram (директ, комментарии, сторис) и сообщества ВК через Wazzup, фильтр постов.</li>
+      <li>Воронка «Соцсети: разбор»: этапы, причины закрытия, автозакрытие реакций, страховка на случай сбоя.</li>
+      <li>ИИ на платформе Suvvy: инструкция под вашу пряжу, четыре типа обращений, запись причины в сделку, голосовые.</li>
+      <li>Проверка на тестовых сообщениях: заявки, комплименты, опечатки, фото.</li></ul></div><div class="sum" style="flex-direction:column;align-items:flex-start;gap:8px"><div class="big">Дни 1–5</div><p>Итог: всё подключено, ИИ работает в тихом режиме</p></div></article>
+    <article class="m"><div class="when"><b>Дни 6–9</b><span>проверка и запуск</span></div><div class="body"><h3>Тихий режим и включение</h3><ul>
+      <li>ИИ ставит метки на живых обращениях, мы сверяем и правим инструкцию.</li>
+      <li>Считаем реальную стоимость ИИ на одно обращение и показываем вам.</li>
+      <li>Включаем распределение: заявки — менеджерам, реакции — в отдельный этап.</li>
+      <li>Короткая инструкция и созвон с менеджерами: где смотреть реакции, как вернуть ошибочно отсеянное.</li></ul></div><div class="sum" style="flex-direction:column;align-items:flex-start;gap:8px"><div class="big">Дни 6–9</div><p>Итог: система работает сама</p></div></article>
+  </div>
+  <div class="sum" style="margin-top:16px"><div class="big">45 000 ₽ за всю работу</div><p>Срок — 9 рабочих дней с момента, когда получим доступы к amoCRM, Wazzup и соцсетям. Ежемесячные сервисы оплачиваются отдельно, напрямую сервисам: их список и примерная стоимость ниже.</p></div>
+  </section>
+
+  <section id="subs"><style>
+#subs table{width:100%;border-collapse:collapse;font-size:15px}#subs th,#subs td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}#subs th{font:600 13px/1.3 var(--f-head);color:var(--muted)}#subs .n{text-align:right;white-space:nowrap}#subs .sub{display:block;font-size:13px;color:var(--muted)}#subs .tot td{font-weight:700}
+@media(max-width:600px){#subs table,#subs tbody,#subs tr,#subs td{display:block;width:100%}#subs thead{display:none}#subs tr{padding:10px 0;border-bottom:1px solid var(--line)}#subs td{border:0;padding:2px 4px}#subs td.n{text-align:left}}
+</style><div class="head"><span class="badge">Ежемесячные сервисы</span><h2>Что оплачивается помесячно</h2><p class="muted">Это не наша работа, а сервисы, через которые всё работает. Вы платите им напрямую. Цифры ниже — ориентир на декабрь 2026 года, точные суммы увидим в первую неделю работы.</p></div>
+  <div class="tbl"><table><thead><tr><th>Сервис</th><th>Как считается</th><th class="n">В месяц</th></tr></thead><tbody>
+    <tr><td>Wazzup: Instagram и ВКонтакте в amoCRM</td><td>2 канала; цена зависит от числа диалогов в месяц, есть 3 дня бесплатного теста</td><td class="n">от 800 ₽ за канал</td></tr>
+    <tr><td>Suvvy: ИИ, который разбирает обращения<span class="sub">оплата по факту: пополняете баланс, он списывается за каждое разобранное обращение</span></td><td>По нашей оценке 1,5–4 ₽ за обращение. Например, 1 000 обращений ≈ 1 500–4 000 ₽, 10 000 обращений ≈ 15 000–40 000 ₽</td><td class="n">по объёму</td></tr>
+    <tr><td>Лицензии amoCRM</td><td>Действующие. Для автоматических действий в воронке нужен тариф не ниже «Расширенного»: проверим на старте</td><td class="n">без изменений</td></tr>
+  </tbody></table></div>
+  <ul style="margin:16px 0 0;padding-left:22px;font-size:15px;line-height:1.55">
+    <li><b>Как держим расход на ИИ низким:</b> короткая инструкция, ИИ работает только на этапе разбора и отключается, как только сделка ушла менеджеру; голые эмодзи отсекаем ещё до ИИ. У Suvvy есть необязательная подписка со скидкой на обработку 20–35 % — подскажем, нужна ли она при вашем объёме.</li>
+    <li><b>Wazzup дешевле при оплате вперёд:</b> за полгода скидка 10 %, за год 20 %.</li>
+  </ul>
+  </section>
+
+  <section id="risks"><div class="head"><span class="badge">Честно о рисках</span><h2>Что важно знать заранее</h2></div>
+  <div class="read">
+    <article><span class="tag">Стоимость ИИ</span><p>Цена за обращение зависит от длины сообщений и инструкции, поэтому сейчас это оценка. Реальную цифру покажем на ваших обращениях в дни 6–9, до включения распределения.</p></article>
+    <article><span class="tag">Instagram</span><p>Подключение идёт через Meta, вход через аккаунт Facebook. Деятельность Meta в России запрещена, и подключение может периодически слетать. Переподключение занимает несколько минут.</p></article>
+    <article><span class="tag">Личная страница ВК</span><p>Надёжно подключается только сообщество. Личную страницу не обещаем: сообщения оттуда теряются. Покупателей лучше переводить в сообщения сообщества.</p></article>
+    <article><span class="tag">Точность ИИ</span><p>Стопроцентной точности не будет ни у ИИ, ни у человека. Поэтому все сомнительные обращения уходят менеджеру, а распределение включаем только после проверки на ваших данных.</p></article>
+  </div></section>
+
+  <section class="end"><span class="badge">Следующий шаг</span><h2>Начинаем с доступов</h2><p>Для старта нужны: доступ администратора к amoCRM, к Wazzup (или оплата нового аккаунта), к Instagram и сообществу ВК, а также список продающих постов и менеджеров, которые принимают заявки. Решим и одно: нужен ли автоответ на реакции (например: «Спасибо! Если захотите заказать — пишите») или молчим.</p></section>
+  <p class="draft">Версия 2 · 03.12.2026 · SolutionCRM · 45 000 ₽, 9 рабочих дней. Wazzup и Suvvy оплачиваются сервисам напрямую. Типы обращений — рабочий план, уточним на старте.</p>
+</main>
+</body>
+</html>
