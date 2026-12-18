@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>МеталлСервис: схема звонков</title>
+<meta name="claude:search" content="Простая схема звонков компании: как сейчас идут входящие и исходящие звонки через виртуальную АТС и как договорились настроить. Сценарии по шагам: новый клиент, повторный звонок, менеджер перезванивает сам. Цепочки шагов слева направо со стрелками на светлом фоне, похоже на схему маршрутов.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f5f7fa;--card:#fff;--ink:#1a2330;--mut:#5d6b7c;--blue:#1f6feb;--blue-bg:#e8f0fe;--red:#d93f4c;--red-bg:#fdecee;--ok:#16915a;--ok-bg:#e6f6ee;--line:#d8dee6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+header{padding:40px 0 24px;background:#fff;border-bottom:1px solid var(--line)}
+.brand{color:var(--blue);font-weight:700;font-size:14px}
+h1{font-weight:700;font-size:clamp(28px,4vw,42px);line-height:1.1;margin:8px 0 12px}
+.lead{font-size:17px;color:var(--mut);max-width:780px;margin:0}
+.lead b{color:var(--ink)}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+nav a{color:var(--ink);text-decoration:none;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-size:14px}
+nav a:hover{border-color:var(--blue);color:var(--blue)}
+section{padding:30px 0}
+h2{font-size:26px;font-weight:700;line-height:1.2;margin:0 0 6px}
+.sub{color:var(--mut);margin:0 0 18px;max-width:780px}
+.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:99px;padding:3px 10px;margin-bottom:10px}
+.t-now{background:var(--blue-bg);color:var(--blue)}
+.t-bad{background:var(--red-bg);color:var(--red)}
+.t-new{background:var(--ok-bg);color:var(--ok)}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+.sc h3{margin:0 0 14px;font-size:19px;line-height:1.25}
+.flow{display:flex;flex-wrap:nowrap;align-items:stretch;gap:0;overflow-x:auto;padding-bottom:6px}
+.st{flex:1 1 0;min-width:150px;max-width:260px;background:#f8fafc;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;font-weight:700;font-size:15px;line-height:1.3}
+.st small{display:block;font-weight:400;color:var(--mut);font-size:13px;margin-top:4px}
+.st.bad{border-color:var(--red);background:var(--red-bg);color:var(--red)}
+.st.good{border-color:var(--ok);background:var(--ok-bg);color:var(--ok)}
+.st.bad small,.st.good small{color:var(--ink)}
+.ar{flex:none;align-self:center;color:var(--blue);font-size:24px;font-weight:700;padding:0 8px}
+.note{margin:14px 0 0;color:var(--mut);font-size:15px}
+.note b{color:var(--ink)}
+.team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.mg{background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.mg b{display:block}
+.mg span{color:var(--mut);font-size:13px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+ul{margin:0;padding-left:20px}
+li{margin:6px 0}
+.big{font-size:26px;font-weight:700;line-height:1;color:var(--ok)}
+.q li{color:var(--mut)}
+.q li b{color:var(--ink)}
+.cmp{display:flex;flex-direction:column;gap:10px}
+.row{display:flex;align-items:stretch;gap:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.row .lb{flex:0 0 170px;font-weight:700;font-size:15px;line-height:1.3;align-self:center;padding-right:12px}
+.row .lb small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+.cells{flex:1;display:flex;align-items:stretch;overflow-x:auto}.c{flex:1 1 0;min-width:170px;border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.35}
+.c i{display:block;font-style:normal;font-size:12px;font-weight:700;margin-bottom:3px}
+.c.now{background:var(--red-bg);color:var(--ink)}.c.now i{color:var(--red)}
+.c.agr{background:var(--ok-bg)}.c.agr i{color:var(--ok)}
+.c.set{background:var(--blue-bg)}.c.set i{color:var(--blue)}
+.c.same{background:#f1f3f6}.c.same i{color:var(--mut)}
+.row .ar{font-size:20px}
+footer{padding:24px 0 48px;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:760px){.row{flex-direction:column}.row .lb{flex-basis:auto;padding:0 0 8px}.c{min-width:200px}.two,.team{grid-template-columns:minmax(0,1fr)}.st{min-width:140px}}
+</style>
+</head>
+<body>
+<header class="w">
+  <div class="brand">SolutionCRM · МеталлСервис</div>
+  <h1>Звонки работают. Меняем одно: кто становится ответственным и куда идёт повторный звонок</h1>
+  <p class="lead">Приём звонков, исходящие и <b>записи разговоров работают</b>, история звонков сохраняется. Проблема сейчас: звонок нового клиента падает в «Неразобранное» без ответственного, и повторный звонок того же клиента может уйти другому менеджеру. Ниже — как это устроено сейчас и как договорились 02.12.</p>
+  <nav>
+    <a href="#change">Что изменить</a><a href="#atc">Что в АТС</a><a href="#now">Как сейчас</a><a href="#out">Менеджер звонит сам</a><a href="#agreed">Как договорились</a>
+  </nav>
+</header>
+
+<section id="change"><div class="w">
+  <span class="tag t-new">Главное</span>
+  <h2>Что нужно изменить, чтобы звонки работали по согласованной схеме</h2>
+  <p class="sub">Каждая строка — одно правило: как работает сейчас, как договорились 02.12 и что для этого настраиваем. Серая строка уже работает правильно.</p>
+  <div class="cmp">
+  <div class="row"><div class="lb">Новый клиент: кто ответственный</div><div class="cells">
+    <div class="c now"><i>Сейчас</i>Заявка в «Неразобранном», ответственного нет</div><div class="ar">→</div>
+    <div class="c agr"><i>Как согласовано</i>Сразу контакт и сделка в «Первичных продажах», ответственный — кто взял трубку</div><div class="ar">→</div>
+    <div class="c set"><i>Что настроить</i>Создавать сделку на ответившего вместо «Неразобранного»</div></div></div>
+  <div class="row"><div class="lb">Новый клиент: у кого звонит</div><div class="cells">
+    <div class="c now"><i>Сейчас</i>Звонок идёт на отдел «Металл Сервис»</div><div class="ar">→</div>
+    <div class="c agr"><i>Как согласовано</i>У всех свободных сразу, кроме тех, кто сейчас разговаривает</div><div class="ar">→</div>
+    <div class="c set"><i>Что настроить</i>Отдел — режим «звонить всем одновременно», занятых пропускать</div></div></div>
+  <div class="row"><div class="lb">Повторный звонок<small>есть открытая сделка</small></div><div class="cells">
+    <div class="c now"><i>Сейчас</i>Снова на весь отдел, может взять любой</div><div class="ar">→</div>
+    <div class="c agr"><i>Как согласовано</i>20 секунд — ответственному, потом остальным по очереди, по кругу</div><div class="ar">→</div>
+    <div class="c set"><i>Что настроить</i>Сначала звонок ответственному из amoCRM, потом очередь по 20 секунд</div></div></div>
+  <div class="row"><div class="lb">Клиент есть, сделки нет<small>покупал раньше</small></div><div class="cells">
+    <div class="c now"><i>Сейчас</i>Как новый: на весь отдел</div><div class="ar">→</div>
+    <div class="c agr"><i>Как согласовано</i>Новая сделка в «Повторных продажах», дальше как повторный звонок</div><div class="ar">→</div>
+    <div class="c set"><i>Что настроить</i>Создание сделки в «Повторных» на ответственного по контакту</div></div></div>
+  <div class="row"><div class="lb">Ответил не ответственный</div><div class="cells">
+    <div class="c now"><i>Сейчас</i>Ничего не происходит, неясно, кто ведёт</div><div class="ar">→</div>
+    <div class="c agr"><i>Как согласовано</i>Ответственный не меняется, ответивший пишет примечание в сделке</div><div class="ar">→</div>
+    <div class="c set"><i>Что настроить</i>Автозадача ответственному: «открыть сделку, прочитать примечание, перезвонить»</div></div></div>
+  <div class="row"><div class="lb">Никто не взял трубку</div><div class="cells">
+    <div class="c now"><i>Сейчас</i>Пропущенный никому не назначен</div><div class="ar">→</div>
+    <div class="c agr"><i>Как согласовано</i>Новый клиент — сделка и задача РОПу. Текущий — задача ответственному «перезвонить»</div><div class="ar">→</div>
+    <div class="c set"><i>Что настроить</i>Две автозадачи на пропущенный</div></div></div>
+  <div class="row"><div class="lb">Режим работы</div><div class="cells">
+    <div class="c now"><i>Сейчас</i>«Круглосуточно»</div><div class="ar">→</div>
+    <div class="c agr"><i>Как согласовано</i>Пн–пт 8:30–17:30 по Уфе. В обед звонки идут, отвечает дежурный</div><div class="ar">→</div>
+    <div class="c set"><i>Что настроить</i>Номер — режим «По расписанию»</div></div></div>
+  <div class="row"><div class="lb">Нерабочее время</div><div class="cells">
+    <div class="c now"><i>Сейчас</i>Приветствие и попытка дозвониться</div><div class="ar">→</div>
+    <div class="c agr"><i>Как согласовано</i>Короткое голосовое сообщение. Утром — задача перезвонить</div><div class="ar">→</div>
+    <div class="c set"><i>Что настроить</i>Голосовое сообщение и задачи на утро: ответственному или РОПу</div></div></div>
+  <div class="row"><div class="lb">Поставщики, бухгалтерия, партнёры</div><div class="cells">
+    <div class="c now"><i>Сейчас</i>Звонок попадает в заявки, как от клиента</div><div class="ar">→</div>
+    <div class="c agr"><i>Как согласовано</i>Флаг «Не создавать сделки»: звонок идёт и пишется, сделка не создаётся</div><div class="ar">→</div>
+    <div class="c set"><i>Что настроить</i>Поле-флаг в контакте и отметить контакты по списку компании</div></div></div>
+  <div class="row"><div class="lb">Исходящие и записи</div><div class="cells">
+    <div class="c same"><i>Сейчас</i>Менеджер звонит со своего рабочего номера, разговор записан</div><div class="ar">→</div>
+    <div class="c same"><i>Как согласовано</i>Так и остаётся</div><div class="ar">→</div>
+    <div class="c same"><i>Что настроить</i>Ничего</div></div></div>
+  </div>
+</div></section>
+
+<section id="atc"><div class="w">
+  <span class="tag t-now">Настроено в кабинете АТС МТС</span>
+  <h2>Один общий номер и четыре менеджера</h2>
+  <p class="sub">По скриншотам кабинета: на общий номер звонок идёт круглосуточно, сначала приветствие, потом на отдел «Металл Сервис». У каждого сотрудника свой рабочий мобильный, на нём он принимает звонки.</p>
+  <div>
+    <div class="sc">
+      <h3>Общий номер компании</h3>
+      <div class="flow">
+        <div class="st">+7 992 704-82-11<small>общий номер</small></div><div class="ar">→</div>
+        <div class="st">Круглосуточно<small>режим работы</small></div><div class="ar">→</div>
+        <div class="st">Приветствие<small>«Здравствуйте, компания Металл Сервис. Оставайтесь на линии…»</small></div><div class="ar">→</div>
+        <div class="st">Отдел «Металл Сервис»<small>звонок у сотрудников отдела</small></div>
+      </div>
+    </div>
+    <div class="sc">
+      <h3>Сотрудники в АТС (внутренние номера)</h3>
+      <div class="team">
+        <div class="mg"><b>700</b><span>Администратор, «Главный номер»</span></div>
+        <div class="mg"><b>701</b><span>Менеджер</span></div>
+        <div class="mg"><b>702</b><span>Менеджер</span></div>
+        <div class="mg"><b>703</b><span>Менеджер</span></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="now"><div class="w">
+  <span class="tag t-bad">Как сейчас</span>
+  <h2>Новый клиент дозвонился, но ни за кем не закреплён</h2>
+  <p class="sub">Для примера — менеджер А и менеджер Б. С любыми менеджерами то же самое.</p>
+
+  <div class="sc">
+    <h3>1. Новый клиент звонит впервые</h3>
+    <div class="flow">
+      <div class="st">Клиент<small>звонит на общий номер</small></div><div class="ar">→</div>
+      <div class="st">Приветствие</div><div class="ar">→</div>
+      <div class="st">Звонит у менеджеров отдела</div><div class="ar">→</div>
+      <div class="st good">Менеджер А взял трубку<small>звонок у него на телефоне, разговор записывается</small></div><div class="ar">→</div>
+      <div class="st bad">amoCRM: «Неразобранное»<small>ответственного нет</small></div>
+    </div>
+  </div>
+
+  <div class="sc">
+    <h3>2. Тот же клиент звонит ещё раз</h3>
+    <div class="flow">
+      <div class="st">Тот же клиент<small>снова на общий номер</small></div><div class="ar">→</div>
+      <div class="st">Приветствие</div><div class="ar">→</div>
+      <div class="st">Снова звонит у всех в отделе<small>система не знает, что клиент «закреплён за менеджером А»</small></div><div class="ar">→</div>
+      <div class="st bad">Взял менеджер Б<small>не знает, о чём говорили; клиент объясняет заново</small></div>
+    </div>
+    <p class="note"><b>Итог:</b> у клиента нет «своего» менеджера, непонятно, кто его ведёт и с кого спрашивать результат.</p>
+  </div>
+</div></section>
+
+<section id="out"><div class="w">
+  <span class="tag t-now">Работает так и останется</span>
+  <h2>Менеджер перезванивает сам — клиент видит его рабочий номер</h2>
+  <p class="sub">Это не ошибка, так устроено: исходящий звонок идёт с номера того, кто звонит, а не с общего.</p>
+  <div class="sc">
+    <h3>3. Менеджер А сам перезванивает клиенту</h3>
+    <div class="flow">
+      <div class="st">Менеджер А звонит<small>со своего рабочего номера</small></div><div class="ar">→</div>
+      <div class="st">У клиента на экране<small>номер менеджера А, а не общий +7 992 704-82-11</small></div><div class="ar">→</div>
+      <div class="st good">Разговор записан<small>звонок в истории</small></div>
+    </div>
+    <p class="note"><b>Что сказать менеджерам и клиентам:</b> «Вам может звонить ваш менеджер со своего рабочего номера». Клиент не удивится незнакомому номеру и сможет сохранить контакт своего менеджера.</p>
+  </div>
+</div></section>
+
+<section id="agreed"><div class="w">
+  <span class="tag t-new">Как договорились 02.12</span>
+  <h2>Кто взял трубку первым — тот и ответственный. Дальше клиент звонит сначала ему</h2>
+  <p class="sub">Схема, которую согласовали с Ренатой и Эдуардом. «Звонит всем сразу» — это новый клиент, «по очереди» — уже чей-то клиент. Со временем менеджеры будут различать это на слух.</p>
+
+  <div class="sc">
+    <h3>А. Новый клиент</h3>
+    <div class="flow">
+      <div class="st">Клиент<small>звонит на общий номер</small></div><div class="ar">→</div>
+      <div class="st">Звонит у всех свободных сразу<small>кто не на линии</small></div><div class="ar">→</div>
+      <div class="st">Сделка создаётся<small>воронка «Первичные продажи»</small></div><div class="ar">→</div>
+      <div class="st good">Менеджер А взял первым<small>ответственный по контакту и сделке — Менеджер А</small></div>
+    </div>
+    <p class="note"><b>Никто не взял:</b> сделка и задача «Пропущенный звонок» уходят РОПу.</p>
+  </div>
+
+  <div class="sc">
+    <h3>Б. Тот же клиент звонит ещё раз (у него есть открытая сделка)</h3>
+    <div class="flow">
+      <div class="st">Тот же клиент<small>на общий номер</small></div><div class="ar">→</div>
+      <div class="st good">20 секунд звонит менеджеру А<small>его ответственной</small></div><div class="ar">→</div>
+      <div class="st">Не взял — остальным по очереди<small>по 20 секунд, по кругу</small></div><div class="ar">→</div>
+      <div class="st">Взял менеджер Б<small>пишет в сделке примечание, о чём был разговор</small></div><div class="ar">→</div>
+      <div class="st good">менеджеру А — автозадача<small>посмотреть сделку и перезвонить</small></div>
+    </div>
+    <p class="note"><b>Ответственный не меняется.</b> Продажи личные: клиент остаётся за менеджером А. <b>Никто не взял:</b> менеджеру А задача «Пропущенный звонок — перезвонить».</p>
+  </div>
+
+  <div class="sc">
+    <h3>В. Клиент уже есть, открытой сделки нет</h3>
+    <div class="flow">
+      <div class="st">Знакомый клиент<small>на общий номер</small></div><div class="ar">→</div>
+      <div class="st">Новая сделка<small>воронка «Повторные продажи», ответственный по контакту</small></div><div class="ar">→</div>
+      <div class="st good">Дальше как Б<small>20 секунд ответственному, потом по очереди</small></div>
+    </div>
+  </div>
+  <div class="sc">
+    <h3>Г. Поставщики, бухгалтерия, партнёры</h3>
+    <div class="flow">
+      <div class="st">Звонит контакт из базы</div><div class="ar">→</div>
+      <div class="st">В контакте флаг «Не создавать сделки»</div><div class="ar">→</div>
+      <div class="st good">Звонок идёт и записывается<small>сделка не создаётся, воронка не засоряется</small></div>
+    </div>
+  </div>
+  <div class="sc">
+    <h3>Д. Нерабочее время: до 8:30, после 17:30, выходные</h3>
+    <div class="flow">
+      <div class="st">Звонок</div><div class="ar">→</div>
+      <div class="st">Голосовое сообщение<small>«Мы работаем с 8:30 до 17:30, обязательно перезвоним»</small></div><div class="ar">→</div>
+      <div class="st good">Утром — задача перезвонить<small>клиент из базы — ответственному, новый — РОПу</small></div>
+    </div>
+    <p class="note">В обед 13:00–14:00 звонки не отключаем, отвечает дежурный.</p>
+  </div>
+</div></section>
+
+<section id="ask"><div class="w">
+  <div class="sc">
+    <h3>Что нужно от компании, чтобы закончить настройку</h3>
+    <ul class="q">
+      <li><b>Порядок менеджеров в очереди</b> — кто вторым, кто третьим, если ответственный не взял</li>
+      <li><b>Кто дежурит в обед</b> — например, по одному менеджеру на каждый день</li>
+      <li><b>Список поставщиков и других не-продажных контактов</b> — для флага «Не создавать сделки»</li>
+      <li><b>Правило для менеджеров:</b> увидел пропущенный от своего клиента — сначала открыть сделку, прочитать примечание или послушать запись, потом перезванивать</li>
+    </ul>
+  </div>
+</div></section>
+
+<footer class="w">SolutionCRM · по кабинету АТС МТС (скриншоты) и согласованной схеме звонков от 02.12.2026 · имена и личные номера сотрудников не указаны</footer>
+</body>
+</html>
